@@ -45,7 +45,7 @@ export const post: APIRoute = async ({ request }) => {
             body: JSON.stringify({
                 from: 'Formulario Web <onboarding@resend.dev>',
                 to: 'codigoraul@gmail.com',
-                subject: 'Nuevo Mensaje de Landing - diseñopaginas.cl',
+                subject: 'Nuevo Mensaje Sitio web Viña del Mar - diseñopaginas.cl',
                 text: emailContent,
                 reply_to: email
             })
